@@ -4,3 +4,6 @@ data/duckdb_tmp/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+
+# feature tables are rebuilt locally with src/features.py (too big for GitHub)
+data/features/
