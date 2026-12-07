@@ -1,0 +1,6 @@
+data/raw/
+data/taxi.duckdb
+data/duckdb_tmp/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
