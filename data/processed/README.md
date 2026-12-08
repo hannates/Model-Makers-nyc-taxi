@@ -61,7 +61,7 @@ The full table is about 14.4 million rows, load one service each if laptop runs 
 |---|---|
 | `date_hour` | Same as above|
 | `temperature` | in °F |
-| `precipitation` | Inches of rain/snow in that hour |
+| `precipitation` | mms of rain/snow in that hour |
 | `wind_speed` | mph |
 
 Source: Open-Meteo archive API with New York City (40.7128, -74.0060).
