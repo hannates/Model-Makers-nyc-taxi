@@ -34,7 +34,7 @@ ID_COLS = ["service", "LocationID", "Borough", "Zone", "date_hour"]
 TARGET_COLS = ["pickups", "y", "valid_target", "dst_fallback_hour"]
 BASE_FEATURES = [
     c for g in ("calendar", "lags", "rolling", "trend", "neighbors",
-                "weather", "dropoffs", "congestion")
+                "weather", "dropoffs")
     for c in FEATURE_GROUPS[g]
 ]
 def shift(x: np.ndarray, k: int) -> np.ndarray:
